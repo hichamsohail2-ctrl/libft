@@ -217,6 +217,4 @@ norminette *.c libft.h
 
 ---
 
-## Author
 
-Made by **your_login** at 42.
